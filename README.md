@@ -19,7 +19,9 @@ This project includes a few essential files:
 - **`index.css`** *(for demo purposes)*  
   Used to demonstrate the capabilities and utility classes of this framework. Feel free to extend or ignore this based on your use case.
 
-### DEMO
+
+### [Demo](https://biju001.github.io/CSS-Framework/)
+
 ---
 
 ## Core Features

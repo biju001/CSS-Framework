@@ -1,51 +1,80 @@
-# [Your CSS Framework Name]
+# Simple & Easy CSS Framework
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/[your-username]/[your-repo-name])
+A lightweight, beginner-friendly CSS framework designed for rapid prototyping and clean, responsive layouts — without the bloat.
 
-A lightweight and modern CSS framework designed to provide a solid foundation for your web projects with sensible defaults and base styles.
-
----
-
-### **[Live Demo & Documentation](https://[your-username].github.io/[your-repo-name]/)**
-
-*Note: The demo link will work once you rename `example.html` to `index.html` and enable GitHub Pages for this repository.*
+This framework is built on a foundation of simplicity, structure, and a nod to the pioneers of modern CSS resets and conventions.
 
 ---
 
-## Table of Contents
+## ✨ Overview
 
-- [About The Project](#about-the-project)
-- [Features](#features)
-- [Getting Started](#getting-started)
-  - [CDN](#cdn)
-  - [Manual Installation](#manual-installation)
-- [Usage](#usage)
-- [File Structure](#file-structure)
-- [Browser Support](#browser-support)
-- [Contributing](#contributing)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
+This project includes a few essential files:
 
-## About The Project
+- **`reset.css`**  
+  A modified version of *Eric Meyer's Reset CSS*, influenced by the foundational work of [Eric Meyer](http://meyerweb.com), [HTML5 Doctor](http://html5doctor.com), and the legendary [HTML5 Boilerplate](http://html5boilerplate.com). This file helps normalize default browser styling and gives you a clean slate.
 
-This project was born from the need for a simple, un-opinionated CSS starting point. Instead of a heavy, component-based framework, this provides a clean `reset.css` and a `base.css` with smart defaults for typography, forms, and other common HTML elements. It gets out of your way so you can build.
+- **`base.css`**  
+  Provides basic visual styles — spacing, typography, layout widths — to kickstart your UI. Think of it as your stylistic backbone. You can modify fonts, colors, spacing, and layout dimensions here.
 
-## ✨ Features
+- **`exmple.css`** *(for demo purposes)*  
+  Used to demonstrate the capabilities and utility classes of this framework. Feel free to extend or ignore this based on your use case.
 
--   **Lightweight:** No bloat, just the essentials to get you started.
--   **Modern Reset:** Uses a robust HTML5-friendly CSS reset.
--   **Sensible Defaults:** Styled for readability and a clean user experience out of the box.
--   **Easy to Customize:** A simple foundation that's easy to override and extend.
+- **`exmple.html`** *(to be renamed `index.html`)*  
+  A working demo file showing how to apply this framework in real-world layouts.
 
-## 🚀 Getting Started
+---
 
-You can include the framework in your project in two ways:
+## 📦 Core Features
 
-### CDN
+### ✅ Containers & Layout
 
-For quick-starts and prototyping, you can use the jsDelivr CDN link.
+- **`.container`** — A fixed-width (max 1200px) centered wrapper. Ideal for core page sections.
+- **`.section`** — A full-width alternative for edge-to-edge sections. Great for banners, headers, and footers.
 
-```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/[your-username]/[your-repo-name]@latest/reset.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/[your-username]/[your-repo-name]@latest/base.css">
+### ✅ Grid System
+
+A flexible 12-column grid system with two modes:
+
+1. **Standard Grid (4% margin):**  
+   Use `.two.columns`, `.ten.columns`, etc.
+
+2. **No-margin Grid:**  
+   Use `.six.nmcolumns`, `.twelve.nmcolumns`, etc. Ideal for flush layouts.
+
+### ✅ Float Utilities
+
+- `.fl` — Float left  
+- `.fr` — Float right
+
+### ✅ Table Styling (Zebra)
+
+- Wrap your `<table>` inside a `<div class="table-content">` for alternating row styles and improved readability.
+
+### ✅ Clearfix
+
+- Use `.clearfix` or `.cls` to clear floated child elements within a container.
+
+---
+
+## 🙏 Acknowledgements
+
+Special thanks and respectful credit to:
+
+- [**Eric Meyer**](http://meyerweb.com) — for the pioneering CSS reset that inspired `reset.css`.  
+- [**HTML5 Doctor**](http://html5doctor.com) — for guidance on modern semantic markup and reset best practices.  
+- [**HTML5 Boilerplate**](http://html5boilerplate.com) — for offering a resilient front-end foundation many of us have stood on.
+
+Their contributions made this simple framework possible.
+
+---
+
+## 🤝 Contribute or Customize
+
+This framework is intentionally minimal. It’s yours to extend, modify, and personalize for your projects.
+
+If you find it helpful, feel free to star the repo, fork it, or suggest improvements via pull requests or issues.
+
+---
+
+**Happy coding!**  
+May clean CSS and balanced layouts be ever in your favor.

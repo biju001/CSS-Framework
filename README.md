@@ -1,24 +1,51 @@
-## Simple and Easy CSS Framework
+# [Your CSS Framework Name]
 
-This CSS framework aims to provide a straightforward and user-friendly approach to styling your web projects. It consists of several key components:
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/[your-username]/[your-repo-name])
 
-1. **reset.css**: This file is based on Eric Meyer's reset.css and helps normalize browser styles.
+A lightweight and modern CSS framework designed to provide a solid foundation for your web projects with sensible defaults and base styles.
 
-2. **base.css**: While not recommended for extensive modifications, this file offers basic styling options for adjusting colors, fonts, widths, and spacing as needed.
+---
 
-3. **Container and Section Classes**: The default wrapper class is `container`, which enforces a maximum width of 1200px and 100% width for your content. If you require full-width sections, use the `section` class. You can customize the website width by making changes here.
+### **[Live Demo & Documentation](https://[your-username].github.io/[your-repo-name]/)**
 
-4. **Grid System**: We provide a flexible 12-column grid system and two types of grids. The first has a 4% left margin, excluding the 1st column. The second is a 0% margin 12-column grid.
+*Note: The demo link will work once you rename `example.html` to `index.html` and enable GitHub Pages for this repository.*
 
-   - For the 4% grid, use classes like `two.columns`, `ten.columns`, etc.
-   - For the 0% grid, use classes like `six.nmcolumns`, etc.
+---
 
-5. **Float Classes**: We offer separate classes for floating elements left (`fl`) and right (`fr`).
+## Table of Contents
 
-6. **Zebra Table Styling**: Apply the `table-content` class to a `div` and then insert your table code inside the `div` to enable zebra table styling.
+- [About The Project](#about-the-project)
+- [Features](#features)
+- [Getting Started](#getting-started)
+  - [CDN](#cdn)
+  - [Manual Installation](#manual-installation)
+- [Usage](#usage)
+- [File Structure](#file-structure)
+- [Browser Support](#browser-support)
+- [Contributing](#contributing)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
 
-7. **Clearing Child Elements**: To clear child elements, you can use either the `clearfix` class or the `cls` class.
+## About The Project
 
-We hope this framework simplifies your CSS work and enhances your web development experience.
+This project was born from the need for a simple, un-opinionated CSS starting point. Instead of a heavy, component-based framework, this provides a clean `reset.css` and a `base.css` with smart defaults for typography, forms, and other common HTML elements. It gets out of your way so you can build.
 
-Feel free to provide feedback or contribute to its improvement!
+## ✨ Features
+
+-   **Lightweight:** No bloat, just the essentials to get you started.
+-   **Modern Reset:** Uses a robust HTML5-friendly CSS reset.
+-   **Sensible Defaults:** Styled for readability and a clean user experience out of the box.
+-   **Easy to Customize:** A simple foundation that's easy to override and extend.
+
+## 🚀 Getting Started
+
+You can include the framework in your project in two ways:
+
+### CDN
+
+For quick-starts and prototyping, you can use the jsDelivr CDN link.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/[your-username]/[your-repo-name]@latest/reset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/[your-username]/[your-repo-name]@latest/base.css">

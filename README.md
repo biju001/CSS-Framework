@@ -54,7 +54,7 @@ A flexible 12-column grid system with two modes:
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 Special thanks and respectful credit to:
 
@@ -66,7 +66,7 @@ Their contributions made this simple framework possible.
 
 ---
 
-## 🤝 Contribute or Customize
+## Contribute or Customize
 
 This framework is intentionally minimal. It’s yours to extend, modify, and personalize for your projects.
 

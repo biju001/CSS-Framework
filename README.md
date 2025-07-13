@@ -6,7 +6,7 @@ This framework is built on a foundation of simplicity, structure, and a nod to t
 
 ---
 
-## ✨ Overview
+## Overview
 
 This project includes a few essential files:
 
@@ -16,22 +16,20 @@ This project includes a few essential files:
 - **`base.css`**  
   Provides basic visual styles — spacing, typography, layout widths — to kickstart your UI. Think of it as your stylistic backbone. You can modify fonts, colors, spacing, and layout dimensions here.
 
-- **`exmple.css`** *(for demo purposes)*  
+- **`index.css`** *(for demo purposes)*  
   Used to demonstrate the capabilities and utility classes of this framework. Feel free to extend or ignore this based on your use case.
 
-- **`exmple.html`** *(to be renamed `index.html`)*  
-  A working demo file showing how to apply this framework in real-world layouts.
-
+### DEMO
 ---
 
-## 📦 Core Features
+## Core Features
 
-### ✅ Containers & Layout
+### Containers & Layout
 
 - **`.container`** — A fixed-width (max 1200px) centered wrapper. Ideal for core page sections.
 - **`.section`** — A full-width alternative for edge-to-edge sections. Great for banners, headers, and footers.
 
-### ✅ Grid System
+### Grid System
 
 A flexible 12-column grid system with two modes:
 
@@ -41,16 +39,16 @@ A flexible 12-column grid system with two modes:
 2. **No-margin Grid:**  
    Use `.six.nmcolumns`, `.twelve.nmcolumns`, etc. Ideal for flush layouts.
 
-### ✅ Float Utilities
+### Float Utilities
 
 - `.fl` — Float left  
 - `.fr` — Float right
 
-### ✅ Table Styling (Zebra)
+### Table Styling (Zebra)
 
 - Wrap your `<table>` inside a `<div class="table-content">` for alternating row styles and improved readability.
 
-### ✅ Clearfix
+### Clearfix
 
 - Use `.clearfix` or `.cls` to clear floated child elements within a container.
 

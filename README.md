@@ -78,3 +78,12 @@ If you find it helpful, feel free to star the repo, fork it, or suggest improvem
 
 **Happy coding!**  
 May clean CSS and balanced layouts be ever in your favor.
+
+## Maintainer
+
+Maintained by Iqram Ahmed — Senior Product Designer
+& SaaS Consultant.
+
+- [Professional Portfolio](https://iqramahmed.com/)
+- [LinkedIn](https://www.linkedin.com/in/iqramahmed/)
+- [Digital Resources](https://iqramahmed.gumroad.com/)
